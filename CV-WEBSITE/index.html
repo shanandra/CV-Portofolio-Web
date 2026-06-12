@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curriculum Vitae</title>
+     <!-- Link 2: Google Fonts berfungsi menampilkan font yang lebih menarik dari google -->
+     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+     <!-- Link 3: Font Awesome berfungsi menampilkan ikon siap pakai -->
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+      <!-- Link 1: Bootstrap CSS memberi tampilan otomatis menarik-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+      <!-- Menghubungkan File CSS Terpisah -->
+       <link rel="stylesheet" href="CSS.css">
+</head>
+<body>
+    <!-- Shanandra Alivia Rusdi_250401010492_IF210_Pemrograman Web I -->
+     <!-- Elemen 1: Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <!-- Nama dipojok kiri navbar -->
+             <a class="navbar-brand" href="#home">Shanandra Alivia Rusdi</a>
+            <button class="navbar-toggler" type="button"
+             data-bs-toggle="collapse" data-bs-target="#nav">
+             <span class="navbar-toggler-icon"></span>
+            </button>
+             <div class="collapse navbar-collapse" id="nav">
+              <ul class="navbar-nav ms-auto">
+                 <li class="nav-item"><a class="nav-link" href="#home">Beranda</a></li>
+                 <li class="nav-item"><a class="nav-link" href="#about">Tentang</a></li>
+                 <li class="nav-item"><a class="nav-link" href="#pendidikan">Pendidikan</a></li>
+                 <li class="nav-item"><a class="nav-link" href="#keahlian">Keahlian</a></li>
+                 <li class="nav-item"><a class="nav-link" href="#pengalaman">Pengalaman</a></li>
+                 <li class="nav-item"><a class="nav-link" href="#portofolio">Portofolio</a></li>
+                 <li class="nav-item"><a class="nav-link" href="#contact">Kontak</a></li>
+                </ul>
+              </div>
+        </div>
+     </nav>
+     <!-- Elemen 2:Hero -->
+      <section id="home">
+        <div class="container">
+            <div class="row align-items-center gy-5">
+                <div class="col-lg-7 text-center text-lg-start">
+                    <p class="sec-label" style="color: var(--accent)">Curriculum Vitae</p>
+                    <h1 class="hero-name">
+                        Halo, Saya<br>
+                        <span> Shanandra Alivia Rusdi</span>
+                    </h1>
+                    <p class="hero-sub">
+                        Mahasiswa Informatika &bull; Staff Administrasi &bull;
+                    </p>
+                    <div class="d-flex gap-3 flex-wrap justify-content-center justify-content-lg-start">
+                        <a href="#contact" class="btn-gold">
+                            <i class="fas fa-envelope me-2"></i>Hubungi Saya
+                        </a>
+                        <a href="https://wa.me/6285648535630" target="_blank" class="btn-outline">
+                            <i class="fab fa-whatsapp me-2"></i>Chat di WhatsApp
+                        </a>
+                    </div>
+                </div>
+        <div class="col-lg-5 text-center">
+            <!-- Image 1: Foto Profil -->
+             <img src="Foto Profil-baru1.jpeg"
+             alt="Foto Profil"
+             class="hero-img"
+             >
+        </div>
+ </div>
+</div>
+      </section>
+      <!-- Elemen 3: Tentang Saya -->
+       <section id="about">
+        <div class="container">
+            <div class="about-container">
+            <!-- Foto Profil 2 -->
+            <div class="about-img">
+                <img src="Foto Profil-baru2.jpeg" alt="Foto Profil">
+            </div>
+            <!-- Heading section -->
+            <div class="about-content">
+                    <p class="subtitle"><h2><strong>Tentang Saya</strong></h2></p>
+            <!-- Paragraf 1 -->
+             <p class="about-text">
+                <p> Halo, nama saya <strong>Shanandra Alivia Rusdi</strong>, saya seorang mahasiswa semester 1 program studi Informatika di <strong><u>Universitas Siber Asia</u></strong>.
+                </p>
+            <!-- paragraf 2 -->
+                <p> Saat ini saya bekerja di sebuah perusahaan distribusi FMCG. Saya memiliki ketertarikan terhadap dunia digital dan teknologi. Selain itu saya juga menyukai editing sederhana seperti typography dan video pendek.
+                </p>
+            <!-- Paragraf 3 -->
+              <p class="about-text">
+                Di semester ini saya memelajari tentang <strong>HTML, CSS dan Java Script</strong>. Saya berharap dapat memahami dengan baik pembelajaran yang disampaikan dan dapat berkembang di dunia teknologi saat  ini.
+              </p>
+            </div>
+        </div>
+    </div>
+        </section>
+    <!-- Pendidikan -->
+     <section id="pendidikan">
+        <div class="container">
+            <div class="fi">
+                <p class="sec-label">Riwayat</p>
+                <h2 class="sec-title"><strong>Pendidikan</strong></h2>
+            </div>
+    <!-- Tabel 1 : Pendidikan -->
+     <div class="table-responsive fi">
+        <table class="table table-cv table-bordered table-hover">
+            <thead>
+                <tr>
+                    <th>No</th><th>Jenjang</th><th>Nama Institusi</th><th>Jurusan</th><th>Tahun</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>1</strong></td><td>SD</td>
+                    <td>SD Negeri 1 Singojuruh</td><td>-</td><td>2007-2013</td>
+                </tr>
+                <tr>
+                    <td><strong>2</strong></td><td>SMP</td><td>SMP Negeri 1 Singojuruh</td><td>-</td><td>2013-2016</td>
+                </tr>
+                <tr>
+                    <td><strong>3</strong></td><td>SMK</td><td>SMK Negeri Ihya' Ulumudin</td><td>Akuntansi</td><td>2016-2019</td>
+                </tr>
+                <tr>
+                    <td><strong>4</strong></td><td>S1</td><td>Universitas Siber Asia</td><td>Informatika</td><td>2026-sekarang</td>
+                </tr>
+            </tbody>
+        </table>
+     </div>
+    </div>
+     </section>
+     <!-- Keahlian -->
+      <section id="keahlian">
+        <div class="container">
+            <div class="fi">
+                <p class="sec-label">Keahlian</p>
+                <h2 class="sec-title"><strong>Hard Skill</strong></h2>
+            </div>
+            <div class="row gy-4">
+                <div class="col-lg-8 fi">
+                <!-- Tabel -->
+                 <ul class="list-group list-group-flush mb-4">
+                    <li class="list-group-item d-flex justify-content-between">
+                        HTML &amp; CSS <span class="badge bg-dark text-warning">Dasar</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between">
+                        Java Script <span class="badge bg-dark text-warning">Dasar</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between">
+                        PHP &amp; MySql <span class="badge bg-dark text-warning">Dasar</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between">
+                        Typography Editing <span class="badge bg-dark text-warning">Mahir</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between">
+                        Video Editor : Capcut &amp; VN <span class="badge bg-dark text-warning">Mahir</span>
+                    </li>
+                 </ul>
+                </div>
+                <div class="fi">
+                <h2 class="sec-title"><strong>Soft Skill</strong></h2>
+                <div class="row gy-4">
+                    <div class="col-lg-8 fi">
+                    </div>
+                <ul class="list-group list-group-flush mb-4">
+                    <li class="list-group-item d-flex justify-content-between">
+                        Manajemen Waktu
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between">
+                        Problem Solving
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between">
+                        Team Work
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between">
+                        Komunikasi
+                    </li>
+                </ul>
+                </div>
+                <h2 class="sec-title"><strong>Bahasa</strong></h2>
+                <ul class="list-group list-group-flush mb-4">
+                    <li class="list-group-item d-flex justify-content-between">
+                        Bahasa Indonesia <span class="badge bg-dark text-warning">Native</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between">
+                        Bahasa Inggris <span class="badge bg-dark text-warning">Intermediate</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+      </section>
+      <!-- Pengalaman -->
+       <section id="pengalaman">
+        <div class="container">
+            <div class="fi">
+                <p class="sec-label">Pengalaman</p>
+                <h2 class="sec-title"><strong>Pengalaman Kerja</strong></h2>
+            </div>
+            <div class="table-responsive fi">
+            <table class="table table-cv table-bordered table-striped">
+                <thead>
+                    <tr>
+                        <th>No</th><th>Nama Perusahaan</th><th>Posisi</th><th>Tahun</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>1</strong></td><td>PT. Federal International Finance</td><td>Admin</td><td>2018</td>
+                    </tr>
+                    <tr>
+                        <td><strong>2</strong></td><td>Klinik Yoma Medika</td><td>Front Liner</td><td>2021</td>
+                    </tr>
+                    <tr>
+                        <td><strong>3</strong></td><td>CV. Jaya Subur</td><td>Sales Admin</td><td>2023</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+       </section>
+       <!-- Portofolio -->
+        <section id="portofolio">
+    <div class="container">
+      <div class="fi">
+        <p class="sec-label">Hasil Karya</p>
+        <h2 class="sec-title"><strong>Portofolio Saya</strong></h2>
+      </div>
+      <!-- Ordered dan Unordered List -->
+      <p class="intro">Untuk membuat typography, saya menggunakan beberapa tools dibawah ini:</p>
+      <ol>
+        <li> Aplikasi Color Grading
+            <ul>
+                <li type="disc">VSCO</li>
+                <li type="disc">Lightroom</li>
+            </ul>
+        <li> Aplikasi Penambah Teks
+            <ul>
+                <li type="disc">Phonto</li>
+            </ul>
+        </li>
+        </li>
+        <li> Variasi Font
+            <ul>
+                <li type="disc">Search di google : Dafont.com</li>
+            </ul>
+        </li>
+      </ol>
+      <div class="row gy-4">
+        <!-- Card 1 -->
+        <div class="col-md-4 fi">
+          <div class="card-porto">
+                    <!-- Images 1 -->
+            <img src="Typography-1.jpeg">
+            <div class="p-3">
+                <h3 class="sub-title">Aplikasi Editing Color Grading</h3>
+                <p class="card-desc">Ada banyak aplikasi yang dapat digunakan untuk color grading. Tetapi, VSCO dan Lightroom adalah yang paling sering saya gunakan.</p>
+               <a href="https://www.instagram.com/s/aGlnaGxpZ2h0OjE3OTY3NjU5MzE4MzkwMDg0?story_media_id=3101893691389470036_6759043503&igsh=b2xlYTk3dDB6d2Ft" target="_blank"
+                class="btn-gold bt-sm-gold">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+            </div>
+            </div>
+        </div>
+      <!-- Images 2 -->
+       <div class="col-md-4 fi">
+        <div class="card-porto">
+            <img src="Typography-2.jpeg">
+            <div class="p-3">
+                <h3 class="sub-title">Aplikasi Edit Typography</h3>
+                <p class="card-desc"> Phonto adalah aplikasi yang tepat bagi pemula saat ingin belajar membuat typography.</p>
+                <a href="https://www.instagram.com/s/aGlnaGxpZ2h0OjE3OTY3NjU5MzE4MzkwMDg0?story_media_id=3101893691389470036_6759043503&igsh=b2xlYTk3dDB6d2Ft" target="_blank"
+                class="btn-gold bt-sm-gold">
+                <i class="fa-brands fa-instagram"></i>
+                </a>
+            </div>
+        </div>
+       </div>
+       <!-- Images 3 -->
+       <div class="col-md-4 fi">
+        <div class="card-porto">
+            <img src="Typography-3.jpeg">
+            <div class="p-3">
+                <h3 class="sub-title">Font Family</h3>
+                <p class="card-desc">Ada banyak pilihan font yang dapat digunakan untuk variasi dalam typography. Jenis font dapat diunduh gratis di google.</p>
+                <a href="https://www.instagram.com/s/aGlnaGxpZ2h0OjE3OTY3NjU5MzE4MzkwMDg0?story_media_id=3101893691389470036_6759043503&igsh=b2xlYTk3dDB6d2Ft" target="_blank"
+                class="btn-gold bt-sm-gold">
+                <i class="fa-brands fa-instagram"></i>
+                </a>
+            </div>
+        </div>
+       </div>
+       </div>
+       </div>
+        </section>
+       <!-- Kontak -->
+        <section id="contact">
+            <div class="container">
+                <div class="fi">
+                    <p class="sec-label contact-label">Hubungi Saya</p>
+                    <h2 class="sec-title"><strong>Ayo Saling Terkoneksi</strong></h2>
+                </div>
+                <div class="row gy-4">
+                    <div class="col-lg-6 fi">
+                        <div class="c-item">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:shanandraaarr@gmail.com">shanandraaarr@gmail.com</a>
+                        </div>
+                        <div class="c-item">
+                            <i class="fa-brands fa-whatsapp"></i>
+                            <a href="https://wa.me/6285648535630" target="_blank">+62 856-4853-5630</a>
+                        </div>
+                        <div class="c-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <a href="https://maps.google.com/?q=Banyuwangi,+Jawa+Timur,+Indonesia" target="_blank">Banyuwangi, Jawa Timur, Indonesia</a>
+                        </div>
+                        <div class="c-item">
+                            <i class="fab fa-linkedin"></i>
+                            <a href="https://linkedin.com/in/shanandra-alivia-rusdi" target="_blank">Shanandra Alivia Rusdi</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 fi">
+                        <p class="contact-desc">
+                            I’m open to collaborations, freelance projects, and new career opportunities in areas I’m passionate about. 
+                        </p>
+                        <a href="mailto:shanandraaarr@gmail.com" class="btn-gold">
+                            <i class="fas fa-paper-plane me-2"></i>Kirim Email
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Footer -->
+         <footer>
+         <p>
+            &copy; <span id="yr"></span>
+            Shanandra Alivia Rusdi
+            - Dibuat dengan HTML, CSS &amp; JS, Bootstrap
+         </p>
+         </footer>
+<!-- Menghubungkan file JS terpisah -->
+    <script src="JS.js"></script>
+</body>
+</html>
